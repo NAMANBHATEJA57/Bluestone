@@ -60,7 +60,7 @@ export default function LoginPage() {
         transition={{ type: "spring", stiffness: 300, damping: 30 }}
       >
         <div className="p-6 rounded-2xl bg-white shadow-xl flex flex-col gap-6">
-          <h2 className="text-[20px] font-bold text-[#1e4e8c]">Bluestone CRM</h2>
+          <h2 className="text-[20px] font-bold text-[#1e4e8c]">Bluestone Connect</h2>
           
           <form onSubmit={form.handleSubmit(onSubmit)} className="flex flex-col gap-5">
             <div className="flex flex-col gap-2">
